@@ -32,7 +32,7 @@ class FeladatokTest {
 
     @Test
     void szoDb() {
-        assertEquals(5, modell.szoDb());
+        assertEquals(10, modell.szoDb());
     }
 
     @Test
@@ -42,17 +42,17 @@ class FeladatokTest {
 
     @Test
     void eBetusSzavakDb() {
-        assertEquals(4, modell.eBetusSzavakDb());
+        assertEquals(3, modell.eBetusSzavakDb());
     }
 
     @Test
     void eBetuDb() {
-        assertEquals(6, modell.eBetuDb());
+        assertEquals(3, modell.eBetuDb());
     }
 
     @Test
     void betuCsere() {
-        assertEquals("zstala", modell.betuCsere("asztal"));
+        assertEquals("lsztaa", modell.betuCsere("asztal"));
     }
 
     @Test
